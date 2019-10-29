@@ -33,4 +33,4 @@ Potrebbero esserci danni all'impianto idraulico e elettrico a causa della casa v
 Potrebbero esserci cose non più a norma e quindi da sostituire(es:caldaia)
 
 Piano dei costi:
-Partendo dalle mie idee di ristrutturazione, posso fare una stima di quanto andrò a spendere facendo un preventivo. Sicuramente devo tenere un budget superiore a quello della ristrutturazione per evitare di essere colto impreparato a causa di imprevisti per ciò a cui non ho pensato
+Partendo dalle mie idee di ristrutturazione, posso fare una stima di quanto andrò a spendere facendo un preventivo. Sicuramente devo tenere un budget superiore a quello della ristrutturazione per evitare di essere colto impreparato a causa di imprevisti per ciò a cui non ho pensato.
