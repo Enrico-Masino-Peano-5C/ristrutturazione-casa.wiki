@@ -27,6 +27,8 @@ Finanzieri: Genitori, banca
 Permessi: comune e condominio
 Disturbati: vicini di casa
 
+Ambito di progetto:
+
 Analisi dei rischi:
 Possono esserci imprevisti di ogni genere che devo tenere in considerazione
 L'architetto potrebbe non soddisfare a pieno le mie aspettative
