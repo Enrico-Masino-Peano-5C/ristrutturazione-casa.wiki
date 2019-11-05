@@ -29,6 +29,8 @@ Disturbati: vicini di casa
 
 Ambito di progetto:
 
+[WBS](https://github.com/Enrico-Masino-Peano-5C/ristrutturazione-casa/blob/master/5dc129d084704f503d1aa075%20detailed.pdf)
+
 Analisi dei rischi:
 Possono esserci imprevisti di ogni genere che devo tenere in considerazione
 L'architetto potrebbe non soddisfare a pieno le mie aspettative
