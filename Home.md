@@ -39,6 +39,7 @@ Potrebbero esserci cose non più a norma e quindi da sostituire(es:caldaia)
 
 Piano Logico Temporale
 
+![Information Technology](https://user-images.githubusercontent.com/56298620/70505913-79d78d00-1b29-11ea-99d8-3fba5c9a7fcb.png)
 
 
 Piano dei costi:
