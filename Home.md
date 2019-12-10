@@ -61,9 +61,9 @@ Processo di avanzamento lavori:
 2. Scelta del progetto
 3. Ottenere i permessi dal comune e dal condominio
 4. Inizio dei lavori
-5.Sostituzione caldaia
-6.Sostituzione tubature
-7.Sostituzione impianto elettrico
-8.Installazione soggiorno
-9.Ristrutturazione bagno
-10.Completamento installazione accessori.
+5. Sostituzione caldaia
+6. Sostituzione tubature
+7. Sostituzione impianto elettrico
+8. Installazione soggiorno
+9. Ristrutturazione bagno
+10. Completamento installazione accessori.
