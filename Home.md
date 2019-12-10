@@ -43,7 +43,12 @@ Piano Logico Temporale
 
 
 Piano dei costi:
-Partendo dalle mie idee di ristrutturazione, posso fare una stima di quanto andrò a spendere facendo un preventivo. Sicuramente devo tenere un budget superiore a quello della ristrutturazione per evitare di essere colto impreparato a causa di imprevisti per ciò a cui non ho pensato.
+Costo architetto-> 1200€
+Sostituzione caldaia -> 900€
+Costo azienda edile e immobiliare -> 5000 ai 9000€
+Installazione soggiorno -> 2000€
+Ristrutturazione bagno -> 1000€
+Installazione accessori -> 1000€
 
 Processo di avanzamento lavori:
 1. Discussione del progetto con l'architetto
