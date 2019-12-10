@@ -43,11 +43,17 @@ Piano Logico Temporale
 
 
 Piano dei costi:
+
 Costo architetto-> 1200€
+
 Sostituzione caldaia -> 900€
+
 Costo azienda edile e immobiliare -> 5000 ai 9000€
+
 Installazione soggiorno -> 2000€
+
 Ristrutturazione bagno -> 1000€
+
 Installazione accessori -> 1000€
 
 Processo di avanzamento lavori:
