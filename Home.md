@@ -38,7 +38,7 @@ Potrebbero esserci danni all'impianto idraulico e elettrico a causa della casa v
 Potrebbero esserci cose non più a norma e quindi da sostituire(es:caldaia)
 
 Piano Logico Temporale
-![Product Development](https://user-images.githubusercontent.com/56298620/68188045-928fd880-ffa8-11e9-9cfb-66bcf17e43e1.png)
+
 
 
 Piano dei costi:
