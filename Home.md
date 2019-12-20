@@ -5,18 +5,16 @@ Ho ereditato una casa da mia nonna che ha bisogno di un'aria piu giovanile e fre
 Vorrei che la casa fosse accogliente e che il soggiorno sia ampio e luminoso.
 
 Benefici attesi:
-- Vorrei che sembrasse più luminosa;
-- Un soggiorno più ampio;
+- Casa più luminosa;
+- Un soggiorno e un bagno più ampio;
 - Un ingresso più accogliente;
-- Bagno più grande.
 
-Obiettivo: ristrutturare la casa completamente.
-- Capire le mie necessità (organizzazione stanze, colore pareti, elettrodomestici);
-- Budget, quanti soldi ho a disposizione per creare la casa perfetta;
-- Chiamare un architetto competente;
-- Farmi fare un preventivo da diverse aziende (confronto qualità/prezzo);
-- Procurarmi le autorizzazioni necessarie per portare a termine il lavoro;
-- Prendere in considerazione la possibilità di imprevisti.
+Obiettivo: Nel complesso il risultato finito deve avere:
+
+- Nuove finestre più grandi;
+- Bagno che possa ospitare lavatrice e vasca da bagno;
+- Colore più acceso per l'ingresso;
+- Soggiorno con un tavolo e un divano più grande per ospitare amici/parenti.
 
 Attori principali:
 committente: io
