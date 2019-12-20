@@ -17,13 +17,13 @@ Obiettivo: Nel complesso il risultato finito deve avere:
 - Soggiorno con un tavolo e un divano più grande per ospitare amici/parenti.
 
 Attori principali:
-committente: io
-Project Manager: io
-Architetto: studio 
-Azienda edile: ristrutturazione S.r.l.
-Finanzieri: Genitori, banca
-Permessi: comune e condominio
-Disturbati: vicini di casa
+- Committente: io;
+- Project Manager: io;
+- Architetto: studio; 
+- Azienda edile: ristrutturazione S.r.l.;
+- Finanzieri: Genitori, banca;
+- Permessi: comune e condominio;
+- Disturbati: vicini di casa.
 
 Ambito di progetto:
 
